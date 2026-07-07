@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Databases
+*.db
+*.sqlite3
+
+# Environments & Secret Files
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Uploaded Files
+static/uploads/*
+!static/uploads/.gitkeep
